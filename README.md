@@ -142,19 +142,6 @@ A Windows desktop companion for Claude Code. Monitor account usage and run focus
 
 <br/><br/>
 
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api?username=iSixyy&show_icons=true&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6&icon_color=8b7cff&rank_icon=github"
-  alt="GitHub stats"
-/>
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=iSixyy&layout=compact&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6"
-  alt="Top languages"
-/>
-
-<br/><br/>
-
 ### CONNECT
 
 <a href="https://github.com/iSixyy"><img src="https://img.shields.io/badge/GitHub-11101A?style=for-the-badge&logo=github&logoColor=F4F1FF" alt="GitHub" /></a>
