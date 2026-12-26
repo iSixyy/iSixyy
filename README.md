@@ -1,103 +1,173 @@
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=isixyy&label=PROFILE+VIEWS&color=b2924b&style=flat-square" alt="isixyy" />
-</p>
+<!--
+  iSixyy · GitHub Profile
+  Minimal dark / liquid-glass inspired layout.
+  GitHub README does not support custom CSS, so the glass effect is built with
+  translucent SVG panels, subtle gradients and restrained badges.
+-->
 
-<!---->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090f,50:171528,100:09090f&height=180&section=header&text=iSixyy&fontSize=58&fontColor=F4F1FF&fontAlignY=48&desc=Developer%20%20%E2%80%A2%20%20Builder%20%20%E2%80%A2%20%20Always%20creating&descSize=13&descAlignY=72&descColor=A9A4BB" width="100%" alt="iSixyy header" />
 
 <br/>
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=1&pause=9999999&color=b2924b&center=true&vCenter=true&width=300&height=22&lines=%2F%2F+TECH+STACK" alt="Stack" />
+
+<a href="https://github.com/iSixyy">
+  <img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=8B7CFF&label=PROFILE+VIEWS" alt="Profile views" />
+</a>
+&nbsp;
+<a href="https://github.com/iSixyy?tab=followers">
+  <img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=8B7CFF&label=FOLLOWERS" alt="GitHub followers" />
+</a>
+
 <br/><br/>
 
-<table align="center" style="border: none; border-collapse: collapse; background: transparent; width: 100%;">
-  <tr>
-    <td align="center" valign="top" style="border: none; width: 50%; padding: 15px;">
-      <code style="color: #b2924b; font-size: 13px;"><b>&lt; Languages & Frameworks &gt;</b></code>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/PYTHON-0D0D0D?style=flat-square&logo=python&logoColor=b2924b" alt="Python" />
-      <img src="https://img.shields.io/badge/JAVASCRIPT-0D0D0D?style=flat-square&logo=javascript&logoColor=b2924b" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TYPESCRIPT-0D0D0D?style=flat-square&logo=typescript&logoColor=b2924b" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JAVA-0D0D0D?style=flat-square&logo=openjdk&logoColor=b2924b" alt="Java" />
-      <br/><th:br/>
-      <img src="https://img.shields.io/badge/LUA-0D0D0D?style=flat-square&logo=lua&logoColor=b2924b" alt="Lua" />
-      <img src="https://img.shields.io/badge/REACT-0D0D0D?style=flat-square&logo=react&logoColor=b2924b" alt="React" />
-      <img src="https://img.shields.io/badge/HTML5-0D0D0D?style=flat-square&logo=html5&logoColor=b2924b" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0D0D0D?style=flat-square&logo=css3&logoColor=b2924b" alt="CSS3" />
-    </td>
-    <td align="center" valign="top" style="border: none; width: 50%; padding: 15px;">
-      <code style="color: #b2924b; font-size: 13px;"><b>&lt; Databases &gt;</b></code>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/MONGODB-0D0D0D?style=flat-square&logo=mongodb&logoColor=b2924b" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/REDIS-0D0D0D?style=flat-square&logo=redis&logoColor=b2924b" alt="Redis" />
-      <br/><th:br/>
-      <img src="https://img.shields.io/badge/MYSQL-0D0D0D?style=flat-square&logo=mysql&logoColor=b2924b" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQLITE-0D0D0D?style=flat-square&logo=sqlite&logoColor=b2924b" alt="SQLite" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top" style="border: none; padding: 25px 15px 10px 15px;">
-      <code style="color: #b2924b; font-size: 13px;"><b>&lt; Infrastructure &gt;</b></code>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/UBUNTU_SERVER-0D0D0D?style=flat-square&logo=ubuntu&logoColor=b2924b" alt="Ubuntu" />
-      <img src="https://img.shields.io/badge/DOCKER-0D0D0D?style=flat-square&logo=docker&logoColor=b2924b" alt="Docker" />
-      <img src="https://img.shields.io/badge/LINUX-0D0D0D?style=flat-square&logo=linux&logoColor=b2924b" alt="Linux" />
-      <img src="https://img.shields.io/badge/NGINX-0D0D0D?style=flat-square&logo=nginx&logoColor=b2924b" alt="Nginx" />
-      <img src="https://img.shields.io/badge/PM2-0D0D0D?style=flat-square&logo=pm2&logoColor=b2924b" alt="PM2" />
-    </td>
-  </tr>
+### Building ideas into software.
+
+I’m a developer focused on **backend systems, automation, bots and web applications**.  
+I enjoy turning complex ideas into useful, reliable products.
+
+<br/>
+
+[Website](https://vintagestudio.xyz/) &nbsp;·&nbsp; [Discord](https://discord.com/invite/eCUPGgJR) &nbsp;·&nbsp; [Repositories](https://github.com/iSixyy?tab=repositories)
+
+</div>
+
+---
+
+<div align="center">
+
+### ABOUT
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 / What I do**
+
+- Backend development & APIs
+- Automation and integrations
+- Discord bots and tooling
+- Web applications
+- Game server systems
+
+</td>
+<td width="50%" valign="top">
+
+**02 / Current focus**
+
+- Building practical products
+- Improving system architecture
+- Exploring AI-assisted workflows
+- Open-source experimentation
+- Performance and reliability
+
+</td>
+</tr>
 </table>
 
-</div>
-<br/>
-
-<!-- -->
-
-<br/>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=1&pause=9999999&color=b2924b&center=true&vCenter=true&width=300&height=22&lines=%2F%2F+SYSTEM" alt="System" />
-</div>
+### TECH STACK
 
-```
-VIntageStudio@vps:~$ neofetch
- 
-  OS        ›  Ubuntu 24.04 LTS x86_64
-  Host      ›  KVM VPS — 24/7 Hosting
-  Uptime    ›  99.98%
-  RAM       ›  8 GB / 16 GB
-  Status    ›  ◉ Operational
-```
- 
-<br/>
+**Languages & frameworks**
 
-<!-- -->
- 
-<br/>
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=1&pause=9999999&color=b2924b&center=true&vCenter=true&width=300&height=22&lines=%2F%2F+GITHUB+STATS" alt="Stats" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,lua,react,html,css,fastapi,nodejs&theme=dark" alt="Languages and frameworks" />
+
 <br/><br/>
- 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=isixyy&bg_color=0D0D0D&color=b2924b&line=b2924b&point=ffffff&area=true&area_color=1a1a1a&title_color=b2924b&hide_border=true&custom_title=CONTRIBUTION+ACTIVITY" />
+
+**Databases & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,docker,linux,ubuntu,nginx,git&theme=dark" alt="Databases and infrastructure" />
+
 </div>
-<br/>
 
-<!--  -->
+---
 
-<br/>
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=1&pause=9999999&color=b2924b&center=true&vCenter=true&width=300&height=22&lines=%2F%2F+CONNECT" alt="Connect" />
+
+### SELECTED WORK
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**EveryDay**
+
+A personal productivity app focused on everyday tasks, reminders and a clean experience.
+
+[View project →](https://github.com/iSixyy/EveryDay-app)
+
+</td>
+<td width="50%" valign="top">
+
+**Candlemind AI**
+
+A crypto market analysis project exploring indicators, market scanning and signal generation.
+
+[Explore GitHub →](https://github.com/iSixyy)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**VintageHCF**
+
+Minecraft server development: gameplay systems, custom features and community tooling.
+
+[Explore GitHub →](https://github.com/iSixyy)
+
+</td>
+<td width="50%" valign="top">
+
+**Developer tools**
+
+Bots, automation scripts, APIs and experiments built to solve real problems.
+
+[Browse repositories →](https://github.com/iSixyy?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### GITHUB ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iSixyy&bg_color=0d0b14&color=b8afff&line=8b7cff&point=f4f1ff&area=true&area_color=6557b8&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+
 <br/><br/>
- 
-<a href="http://vintagestudio.xyz/">
-  <img src="https://img.shields.io/badge/WEBSITE-b2924b?style=for-the-badge&logo=opsgenie&logoColor=0D0D0D" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=iSixyy&show_icons=true&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6&icon_color=8b7cff&rank_icon=github" alt="GitHub stats" />
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iSixyy&layout=compact&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=iSixyy&theme=transparent&hide_border=true&background=0D0B14&stroke=39334F&ring=8B7CFF&fire=B8AFFF&currStreakLabel=B8AFFF&sideLabels=C8C4D6&dates=817C91" alt="GitHub streak" />
+
+<br/><br/>
+
+### LET'S CONNECT
+
+<a href="https://github.com/iSixyy">
+  <img src="https://img.shields.io/badge/GitHub-11101A?style=for-the-badge&logo=github&logoColor=F4F1FF" alt="GitHub" />
 </a>
-&nbsp;&nbsp;
+<a href="https://vintagestudio.xyz/">
+  <img src="https://img.shields.io/badge/Website-11101A?style=for-the-badge&logo=googlechrome&logoColor=B8AFFF" alt="Website" />
+</a>
 <a href="https://discord.com/invite/eCUPGgJR">
-  <img src="https://img.shields.io/badge/DISCORD-0D0D0D?style=for-the-badge&logo=discord&logoColor=b2924b" />
+  <img src="https://img.shields.io/badge/Discord-11101A?style=for-the-badge&logo=discord&logoColor=B8AFFF" alt="Discord" />
 </a>
+
 <br/><br/>
-  
-<br/><br/>
- </div>
- 
+
+<sub>Designed with simplicity in mind · © iSixyy</sub>
+
+</div>
