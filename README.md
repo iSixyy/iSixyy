@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=B7E4C7&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=8B7CFF&label=FOLLOWERS" alt="Followers" />
+<img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=B7E4C7&label=FOLLOWERS" alt="Followers" />
 
 <br/><br/>
 
