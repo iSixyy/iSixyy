@@ -14,7 +14,10 @@
 
 ### Building ideas into software.
 
-Developer focused on backend systems, automation, bots and web applications.
+Developer focused on **backend systems, automation, bots and web applications**.  
+I enjoy turning complex ideas into useful, reliable products.
+
+<br/>
 
 [GitHub](https://github.com/iSixyy) &nbsp;·&nbsp; [Contact](https://vintagestudio.xyz)
 
@@ -26,58 +29,84 @@ Developer focused on backend systems, automation, bots and web applications.
 
 ## ABOUT
 
-*Building and maintaining digital products, developer tools and online communities.*
-
 </div>
 
 <table align="center">
 <tr>
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
-### ◈ PRODUCTS
+**01 / What I do**
 
-**[Candlemind AI](https://candlemind.site/)**
-
-Crypto market analysis
-
-<br/>
-
-**[EveryDay](https://everydays.fun/)**
-
-Personal productivity
+- Backend development & APIs
+- Automation and integrations
+- Discord bots and tooling
+- Web applications
+- Game server systems
 
 </td>
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
-### ◈ COMMUNITIES
+**02 / Current focus**
 
-**[VintageHCF](https://discord.vintagehcf.net)**
-
-Minecraft server & community
-
-<br/>
-
-**[VintageStudio](https://vintagestudio.xyz)**
-
-Development tools & services
+- Building practical products
+- Improving system architecture
+- Exploring AI-assisted workflows
+- Open-source experimentation
+- Performance and reliability
 
 </td>
 </tr>
 </table>
 
+---
+
 <div align="center">
 
-<br/>
+## PROJECTS & TOOLS
 
-### ◈ OPEN SOURCE
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-**[Tally](https://github.com/iSixyy/Tally)**
+**[Candlemind AI ↗](https://candlemind.site/)**
 
-A Windows desktop companion for Claude Code. Monitor usage across accounts and run focused AI chats.
+Crypto market analysis.
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-[View repository →](https://github.com/iSixyy/Tally)
+**[EveryDay ↗](https://everydays.fun/)**
+
+Personal productivity app.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[VintageHCF ↗](https://discord.vintagehcf.net)**
+
+Minecraft server and community.
+
+</td>
+<td width="50%" valign="top">
+
+**[VintageStudio ↗](https://vintagestudio.xyz)**
+
+Development tools and services.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+**[Tally — Open Source ↗](https://github.com/iSixyy/Tally)**
+
+A Windows desktop companion for Claude Code. Monitor account usage and run focused AI chats.
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -105,17 +134,24 @@ A Windows desktop companion for Claude Code. Monitor usage across accounts and r
 
 ## GITHUB ACTIVITY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iSixyy&bg_color=0d0b14&color=b8afff&line=8b7cff&point=f4f1ff&area=true&area_color=6557b8&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity" />
+<img
+  width="100%"
+  src="https://camo.githubusercontent.com/bb1d2872a34b18ddf209f6d5e809bf23ed31afdf6413c8dc5cb6ba1de5ee0646/68747470733a2f2f6769746875622d726561646d652d61637469766974792d67726170682e76657263656c2e6170702f67726170683f757365726e616d653d6953697879792662675f636f6c6f723d30643062313426636f6c6f723d623861666666266c696e653d38623763666626706f696e743d66346631666626617265613d7472756526617265615f636f6c6f723d36353537623826686964655f626f726465723d7472756526637573746f6d5f7469746c653d436f6e747269627574696f6e2532306163746976697479"
+  alt="Contribution activity"
+/>
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iSixyy&show_icons=true&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6&icon_color=8b7cff&rank_icon=github" alt="GitHub stats" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iSixyy&layout=compact&hide_border=true&bg_color=0d0b14&title_color=b8afff&text_color=c8c4d6" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=iSixyy&theme=transparent&hide_border=true&background=0D0B14&stroke=39334F&ring=8B7CFF&fire=B8AFFF&currStreakLabel=B8AFFF&sideLabels=C8C4D6&dates=817C91" alt="GitHub streak" />
+<img
+  width="49%"
+  src="https://camo.githubusercontent.com/8fb58c97efec9bd45b6edaf48dbd9861639f30c52f8bb6d5eb83d2d80a314083/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365726e616d653d6953697879792673686f775f69636f6e733d7472756526686964655f626f726465723d747275652662675f636f6c6f723d306430623134267469746c655f636f6c6f723d62386166666626746578745f636f6c6f723d6338633464362669636f6e5f636f6c6f723d3862376366662672616e6b5f69636f6e3d676974687562"
+  alt="GitHub stats"
+/>
+<img
+  width="49%"
+  src="https://camo.githubusercontent.com/df8b2dcabc92d8c5786948aaf9ded6c9cbce222f8ea809adee34b86adfab154e/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365726e616d653d695369787979266c61796f75743d636f6d7061637426686964655f626f726465723d747275652662675f636f6c6f723d306430623134267469746c655f636f6c6f723d62386166666626746578745f636f6c6f723d633863346436"
+  alt="Top languages"
+/>
 
 <br/><br/>
 
