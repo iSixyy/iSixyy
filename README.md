@@ -1,34 +1,22 @@
-<!--
-  iSixyy · GitHub Profile
-  Minimal dark / liquid-glass inspired layout.
-  GitHub README does not support custom CSS, so the glass effect is built with
-  translucent SVG panels, subtle gradients and restrained badges.
--->
+<!-- iSixyy · Minimal dark profile -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090f,50:171528,100:09090f&height=180&section=header&text=iSixyy&fontSize=58&fontColor=F4F1FF&fontAlignY=48&desc=Developer%20%20%E2%80%A2%20%20Builder%20%20%E2%80%A2%20%20Always%20creating&descSize=13&descAlignY=72&descColor=A9A4BB" width="100%" alt="iSixyy header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090f,50:171528,100:09090f&height=170&section=header&text=iSixyy&fontSize=58&fontColor=F4F1FF&fontAlignY=48&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20creating&descSize=13&descAlignY=72&descColor=A9A4BB" width="100%" alt="iSixyy" />
 
 <br/>
 
-<a href="https://github.com/iSixyy">
-  <img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=8B7CFF&label=PROFILE+VIEWS" alt="Profile views" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=8B7CFF&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<a href="https://github.com/iSixyy?tab=followers">
-  <img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=8B7CFF&label=FOLLOWERS" alt="GitHub followers" />
-</a>
+<img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=8B7CFF&label=FOLLOWERS" alt="Followers" />
 
 <br/><br/>
 
 ### Building ideas into software.
 
-I’m a developer focused on **backend systems, automation, bots and web applications**.  
-I enjoy turning complex ideas into useful, reliable products.
+Developer focused on backend systems, automation, bots and web applications.
 
-<br/>
-
-[Website](https://vintagestudio.xyz/) &nbsp;·&nbsp; [Discord](https://discord.com/invite/eCUPGgJR) &nbsp;·&nbsp; [Repositories](https://github.com/iSixyy?tab=repositories)
+[GitHub](https://github.com/iSixyy) &nbsp;·&nbsp; [Contact](https://vintagestudio.xyz)
 
 </div>
 
@@ -36,32 +24,42 @@ I enjoy turning complex ideas into useful, reliable products.
 
 <div align="center">
 
-### ABOUT
+## ABOUT
+
+*Building and maintaining digital products, developer tools and online communities.*
 
 </div>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-**01 / What I do**
+### ◈ PRODUCTS
 
-- Backend development & APIs
-- Automation and integrations
-- Discord bots and tooling
-- Web applications
-- Game server systems
+**[Candlemind AI](https://candlemind.site/)**
+
+Crypto market analysis
+
+<br/>
+
+**[EveryDay](https://everydays.fun/)**
+
+Personal productivity
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-**02 / Current focus**
+### ◈ COMMUNITIES
 
-- Building practical products
-- Improving system architecture
-- Exploring AI-assisted workflows
-- Open-source experimentation
-- Performance and reliability
+**[VintageHCF](https://discord.vintagehcf.net)**
+
+Minecraft server & community
+
+<br/>
+
+**[VintageStudio](https://vintagestudio.xyz)**
+
+Development tools & services
 
 </td>
 </tr>
@@ -69,7 +67,25 @@ I enjoy turning complex ideas into useful, reliable products.
 
 <div align="center">
 
-### TECH STACK
+<br/>
+
+### ◈ OPEN SOURCE
+
+**[Tally](https://github.com/iSixyy/Tally)**
+
+A Windows desktop companion for Claude Code. Monitor usage across accounts and run focused AI chats.
+
+<br/>
+
+[View repository →](https://github.com/iSixyy/Tally)
+
+</div>
+
+---
+
+<div align="center">
+
+## TECH STACK
 
 **Languages & frameworks**
 
@@ -87,60 +103,9 @@ I enjoy turning complex ideas into useful, reliable products.
 
 <div align="center">
 
-### SELECTED WORK
+## GITHUB ACTIVITY
 
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**EveryDay**
-
-A personal productivity app focused on everyday tasks, reminders and a clean experience.
-
-[View project →](https://github.com/iSixyy/EveryDay-app)
-
-</td>
-<td width="50%" valign="top">
-
-**Candlemind AI**
-
-A crypto market analysis project exploring indicators, market scanning and signal generation.
-
-[Explore GitHub →](https://github.com/iSixyy)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**VintageHCF**
-
-Minecraft server development: gameplay systems, custom features and community tooling.
-
-[Explore GitHub →](https://github.com/iSixyy)
-
-</td>
-<td width="50%" valign="top">
-
-**Developer tools**
-
-Bots, automation scripts, APIs and experiments built to solve real problems.
-
-[Browse repositories →](https://github.com/iSixyy?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-### GITHUB ACTIVITY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iSixyy&bg_color=0d0b14&color=b8afff&line=8b7cff&point=f4f1ff&area=true&area_color=6557b8&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iSixyy&bg_color=0d0b14&color=b8afff&line=8b7cff&point=f4f1ff&area=true&area_color=6557b8&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity" />
 
 <br/><br/>
 
@@ -154,17 +119,11 @@ Bots, automation scripts, APIs and experiments built to solve real problems.
 
 <br/><br/>
 
-### LET'S CONNECT
+### CONNECT
 
-<a href="https://github.com/iSixyy">
-  <img src="https://img.shields.io/badge/GitHub-11101A?style=for-the-badge&logo=github&logoColor=F4F1FF" alt="GitHub" />
-</a>
-<a href="https://vintagestudio.xyz/">
-  <img src="https://img.shields.io/badge/Website-11101A?style=for-the-badge&logo=googlechrome&logoColor=B8AFFF" alt="Website" />
-</a>
-<a href="https://discord.com/invite/eCUPGgJR">
-  <img src="https://img.shields.io/badge/Discord-11101A?style=for-the-badge&logo=discord&logoColor=B8AFFF" alt="Discord" />
-</a>
+<a href="https://github.com/iSixyy"><img src="https://img.shields.io/badge/GitHub-11101A?style=for-the-badge&logo=github&logoColor=F4F1FF" alt="GitHub" /></a>
+<a href="https://vintagestudio.xyz"><img src="https://img.shields.io/badge/Development_Tools-11101A?style=for-the-badge&logo=googlechrome&logoColor=B8AFFF" alt="Development tools" /></a>
+<a href="https://discord.vintagehcf.net"><img src="https://img.shields.io/badge/VintageHCF-11101A?style=for-the-badge&logo=discord&logoColor=B8AFFF" alt="VintageHCF" /></a>
 
 <br/><br/>
 
