@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090f,50:171528,100:09090f&height=170&section=header&text=iSixyy&fontSize=58&fontColor=F4F1FF&fontAlignY=48&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20creating&descSize=13&descAlignY=72&descColor=A9A4BB" width="100%" alt="iSixyy" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:f8fff9,45:e8f7ed,100:abd9bb&height=170&section=header&text=iSixyy&fontSize=58&fontColor=183B29&fontAlignY=48&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Always%20creating&descSize=13&descAlignY=72&descColor=456B53" width="100%" alt="iSixyy" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=8B7CFF&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=iSixyy&style=flat&color=B7E4C7&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
 <img src="https://img.shields.io/github/followers/iSixyy?style=flat&color=8B7CFF&label=FOLLOWERS" alt="Followers" />
 
@@ -136,7 +136,7 @@ A Windows desktop companion for Claude Code. Monitor account usage and run focus
 
 <img
   width="100%"
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iSixyy&bg_color=0d0b14&color=b8afff&line=8b7cff&point=f4f1ff&area=true&area_color=6557b8&hide_border=true&custom_title=Contribution%20activity"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=iSixyy&bg_color=0d120f&color=e5f5e9&line=9bc9a8&point=ffffff&area=true&area_color=274a34&hide_border=true&custom_title=Contribution%20activity"
   alt="Contribution activity"
 />
 
@@ -144,9 +144,9 @@ A Windows desktop companion for Claude Code. Monitor account usage and run focus
 
 ### CONNECT
 
-<a href="https://github.com/iSixyy"><img src="https://img.shields.io/badge/GitHub-11101A?style=for-the-badge&logo=github&logoColor=F4F1FF" alt="GitHub" /></a>
-<a href="https://vintagestudio.xyz"><img src="https://img.shields.io/badge/Development_Tools-11101A?style=for-the-badge&logo=googlechrome&logoColor=B8AFFF" alt="Development tools" /></a>
-<a href="https://discord.vintagehcf.net"><img src="https://img.shields.io/badge/VintageHCF-11101A?style=for-the-badge&logo=discord&logoColor=B8AFFF" alt="VintageHCF" /></a>
+<a href="https://github.com/iSixyy"><img src="https://img.shields.io/badge/GitHub-17251C?style=for-the-badge&logo=github&logoColor=E5F5E9" alt="GitHub" /></a>
+<a href="https://vintagestudio.xyz"><img src="https://img.shields.io/badge/Development_Tools-17251C?style=for-the-badge&logo=googlechrome&logoColor=CDEFD5" alt="Development tools" /></a>
+<a href="https://discord.vintagehcf.net"><img src="https://img.shields.io/badge/VintageHCF-17251C?style=for-the-badge&logo=discord&logoColor=CDEFD5" alt="VintageHCF" /></a>
 
 <br/><br/>
 
